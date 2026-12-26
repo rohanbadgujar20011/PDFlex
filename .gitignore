@@ -1,0 +1,6 @@
+# Python virtual environment
+.venv/
+
+# Ignore uploaded files but retain the directory
+/data/uploads/*
+!/data/uploads/.gitkeep
